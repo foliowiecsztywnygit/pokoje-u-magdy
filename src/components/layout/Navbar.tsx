@@ -118,7 +118,7 @@ export function Navbar() {
               alt="Logo"
               className={cn(
                 'w-auto object-contain transition-all',
-                isScrolled ? 'h-10' : 'h-12'
+                isScrolled ? 'h-28' : 'h-32'
               )}
             />
           </Link>
