@@ -47,10 +47,10 @@ export function Hero() {
 
       <div className="container relative z-10 flex flex-col items-center justify-center w-full">
         <FadeIn delay={0.2} className="text-center w-full">
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-ui text-white font-light uppercase tracking-[0.2em] leading-tight">
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-hane text-white font-medium uppercase tracking-[0.18em] leading-tight">
             Pokoje u Magdy
           </h1>
-          <p className="mt-4 text-white/90 font-ui uppercase tracking-widest text-sm md:text-base">
+          <p className="mt-4 text-white/90 font-hane font-medium uppercase tracking-[0.22em] text-sm md:text-base">
             Zakopane
           </p>
         </FadeIn>

@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Hane";
+  src: url("/fonts/Hane-Medium.woff2") format("woff2"),
+    url("/fonts/Hane-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --bg-page: #F9F9F9;
   --bg-card: #FFFFFF;

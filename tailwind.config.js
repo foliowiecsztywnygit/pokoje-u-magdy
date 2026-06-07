@@ -35,6 +35,7 @@ export default {
         heading: ['"Montserrat"', 'sans-serif'],
         body: ['"Montserrat"', 'sans-serif'],
         ui: ['"Montserrat"', 'sans-serif'],
+        hane: ['"Hane"', '"Montserrat"', 'sans-serif'],
       },
       borderRadius: {
         'sm': 'var(--border-radius-sm)',
