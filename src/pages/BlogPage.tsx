@@ -10,8 +10,8 @@ export default function BlogPage() {
   return (
     <div className="pt-24 min-h-screen">
       <Helmet>
-        <title>Blog | Pokoje u Magdy Zakopane</title>
-        <meta name="description" content="Przewodnik po Zakopanem. Poznaj najlepsze atrakcje, szlaki górskie i porady dotyczące pobytu pod Tatrami." />
+        <title>Blog | Cicha Przystań Dzianisz</title>
+        <meta name="description" content="Przewodnik po Podhalu. Poznaj najlepsze atrakcje, szlaki górskie i porady dotyczące pobytu w Dzianiszu i okolicach." />
       </Helmet>
 
       <Section ornament>

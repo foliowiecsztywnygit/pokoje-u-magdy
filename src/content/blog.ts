@@ -23,7 +23,7 @@ export const blogPosts = [
   {
     id: '1',
     slug: 'szlak-na-poranek-bez-tlumow-zakopane',
-    title: 'Szlak idealny na poranek. Gdzie pójść w Tatry, żeby uniknąć tłumów?',
+    title: 'Spokojne szlaki w Zakopanem. Gdzie uciec przed tłumem?',
     metaTitle: 'Spokojne szlaki Zakopane rano: Strążyska, Nosal',
     metaDescription: 'Poranne trasy w Zakopanem: Dolina Strążyska, Droga pod Reglami i Nosal. Konkretny plan, gdy chcesz iść w góry bez tłumów.',
     excerpt: 'Poranne trasy w Zakopanem: Strążyska, Droga pod Reglami i Nosal. Jak wyjść wcześnie, przejść 2–3h i wrócić na spokojne śniadanie.',
@@ -67,11 +67,11 @@ export const blogPosts = [
   <li><strong>Najbardziej dynamicznie:</strong> Nosal + szybki powrót na śniadanie.</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli chcesz Zakopane w wersji spokojnej i dobrze zaplanowanej, poranek jest Twoim sprzymierzeńcem. Zarezerwuj pobyt w naszej willi i zaplanuj krótkie wyjścia do TPN w rytmie ciszy, nie tłumu.</p>
+<p><strong>CTA:</strong> Jeśli chcesz Zakopane w wersji spokojnej i dobrze zaplanowanej, poranek jest Twoim sprzymierzeńcem. Zarezerwuj pobyt w naszej domkach i zaplanuj krótkie wyjścia do TPN w rytmie ciszy, nie tłumu.</p>
 `.trim(),
     category: 'szlaki',
     date: '2026-06-07',
-    image: '/images/blog/szlak-na-poranek-bez-tlumow-zakopane.jpg',
+    image: '/galeria/IMG-20260729-WA0031.jpg',
     keywords: ['spokojne szlaki Zakopane', 'gdzie w góry bez tłumów', 'Dolina Strążyska', 'Droga pod Reglami', 'Nosal', 'wille blisko TPN']
   },
   {
@@ -113,22 +113,22 @@ export const blogPosts = [
   <li><strong>Dzień 2:</strong> poranny szlak (Strążyska / Reglami) → obiad w Kościelisku → kawa i deser.</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli chcesz Zakopane z dobrym rytmem (szlak rano, termy po południu, kolacja bez przypadkowości), zarezerwuj pobyt w naszej willi – chętnie podpowiemy też aktualne, sprawdzone adresy na jedzenie poza Krupówkami.</p>
+<p><strong>CTA:</strong> Jeśli chcesz Zakopane z dobrym rytmem (szlak rano, termy po południu, kolacja bez przypadkowości), zarezerwuj pobyt w naszej domkach – chętnie podpowiemy też aktualne, sprawdzone adresy na jedzenie poza Krupówkami.</p>
 `.trim(),
     category: 'atrakcje',
     date: '2026-06-07',
-    image: '/images/blog/gdzie-zjesc-zakopane-bez-krupowek.jpg',
+    image: '/galeria/IMG-20260729-WA0028.jpg',
     keywords: ['gdzie zjeść Zakopane', 'dobre restauracje Podhale', 'lokalna kuchnia Tatry', 'restauracje Zakopane bez Krupówek']
   },
   {
     id: '3',
     slug: 'romantyczny-weekend-zakopane-plan-premium',
     title: 'Weekend we dwoje w górach. Jak zaplanować relaksujący pobyt pod Tatrami?',
-    metaTitle: 'Romantyczny weekend Zakopane: plan relaksu premium',
-    metaDescription: 'Plan weekendu we dwoje pod Tatrami: spokojny szlak rano, termy, dobra kolacja i komfortowy rytm. Bez przebodźcowania.',
-    excerpt: 'Plan „modern alpine”: krótki szlak rano, termy po południu, kolacja z selekcją, spokojny powrót. Weekend bez przebodźcowania.',
+    metaTitle: 'Romantyczny weekend: plan relaksu premium',
+    metaDescription: 'Romantyczny wyjazd w góry. Plan na relaks w naszych domkach z bali.',
+    excerpt: 'Romantyczny wyjazd: cisza, spokój i prywatny domek u podnóża gór.',
     content: `
-<p>Romantyczny wyjazd w góry nie musi oznaczać listy atrakcji do odhaczenia. W wersji premium chodzi o ciszę, dobry sen, spokojne tempo i selekcję miejsc. Ten plan działa, jeśli interesuje Cię <strong>romantyczny weekend w Zakopanem</strong> i szukasz standardu <strong>willa premium Zakopane</strong>.</p>
+<p>Romantyczny wyjazd w góry nie musi oznaczać listy atrakcji do odhaczenia. W wersji premium chodzi o ciszę, dobry sen, spokojne tempo i selekcję miejsc. Ten plan działa, jeśli szukasz luksusowych <strong>domków w Dzianiszu</strong>.</p>
 
 <h2>Zasada przewodnia: mniej punktów, więcej jakości</h2>
 <ul>
@@ -164,18 +164,18 @@ export const blogPosts = [
   <li>termos + mała przekąska</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli chcesz weekendu, który realnie wycisza (a nie tylko „zmienia miejsce”), zarezerwuj pobyt w naszej willi premium w Zakopanem. To baza do porannych tras, spokojnych wieczorów i relaksu pod Tatrami.</p>
+<p><strong>CTA:</strong> Jeśli chcesz weekendu, który realnie wycisza (a nie tylko „zmienia miejsce”), zarezerwuj pobyt w naszej domkach premium w Zakopanem. To baza do porannych tras, spokojnych wieczorów i relaksu pod Tatrami.</p>
 `.trim(),
     category: 'weekend',
     date: '2026-06-07',
-    image: '/images/blog/romantyczny-weekend-zakopane-plan-premium.jpg',
-    keywords: ['romantyczny weekend Zakopane', 'apartamenty dla par Tatry', 'willa premium Zakopane', 'weekend we dwoje w górach']
+    image: '/galeria/IMG-20260729-WA0020.jpg',
+    keywords: ['romantyczny weekend Zakopane', 'apartamenty dla par Tatry', 'domek premium Zakopane', 'weekend we dwoje w górach']
   },
   {
     id: '4',
     slug: 'zakopane-atrakcje-na-deszcz-przewodnik',
     title: 'Co robić w Zakopanem, gdy pada deszcz? Przewodnik dla wymagających.',
-    metaTitle: 'Zakopane na deszcz: muzea, termy i plan premium',
+    metaTitle: 'Zakopane atrakcje na deszcz: muzea, termy i plan premium',
     metaDescription: 'Co robić w Zakopanem w deszcz: Hasior, Willa Oksza, Centrum Edukacji TPN, termy i spokojny plan dnia bez chaosu.',
     excerpt: 'Deszcz w Zakopanem: sztuka Hasiora, Willa Oksza, edukacja TPN, termy i reset w komfortowej bazie. Plan dnia bez tłoku.',
     content: `
@@ -185,7 +185,7 @@ export const blogPosts = [
 <h3>Galeria Władysława Hasiora</h3>
 <p>Hasior nie jest „miłym muzeum” – i właśnie dlatego działa. To mocne, wizualne doświadczenie dobre między kawą a termami.</p>
 
-<h3>Willa Oksza (Muzeum Tatrzańskie)</h3>
+<h3>domek Oksza (Muzeum Tatrzańskie)</h3>
 <p>Jeśli lubisz estetykę i chcesz zrozumieć, skąd wziął się styl zakopiański, Oksza jest bardzo dobrym wyborem na deszcz.</p>
 
 <h2>Natura pod dachem: Centrum Edukacji Przyrodniczej TPN</h2>
@@ -201,22 +201,22 @@ export const blogPosts = [
 <h2>Plan dnia na deszcz (bez przebodźcowania)</h2>
 <ul>
   <li><strong>Wariant A:</strong> Hasior → kawa → termy → kolacja.</li>
-  <li><strong>Wariant B:</strong> Willa Oksza → Centrum Edukacji TPN → spokojny wieczór.</li>
+  <li><strong>Wariant B:</strong> domek Oksza → Centrum Edukacji TPN → spokojny wieczór.</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli chcesz Zakopane w wersji spokojnej i wymagającej, zarezerwuj pobyt w naszej willi. Pod konkretną pogodę i porę roku podpowiemy najlepszy plan dnia – bez chaosu i przypadkowych wyborów.</p>
+<p><strong>CTA:</strong> Jeśli chcesz Zakopane w wersji spokojnej i wymagającej, zarezerwuj pobyt w naszej domkach. Pod konkretną pogodę i porę roku podpowiemy najlepszy plan dnia – bez chaosu i przypadkowych wyborów.</p>
 `.trim(),
     category: 'atrakcje',
     date: '2026-06-07',
-    image: '/images/blog/zakopane-atrakcje-na-deszcz-przewodnik.jpg',
-    keywords: ['Zakopane atrakcje na deszcz', 'co robić w niepogodę pod Tatrami', 'Hasior', 'Willa Oksza', 'termalne baseny Zakopane']
+    image: '/galeria/IMG-20260729-WA0025.jpg',
+    keywords: ['Zakopane atrakcje na deszcz', 'co robić w niepogodę pod Tatrami', 'Hasior', 'domek Oksza', 'termalne baseny Zakopane']
   },
   {
     id: '5',
-    slug: 'modern-alpine-styl-goralski-nowoczesna-willa-zakopane',
+    slug: 'modern-alpine-styl-goralski-nowoczesna-domek-zakopane',
     title: 'Architektura Podhala dawniej i dziś. Czym jest styl „Modern Alpine”?',
     metaTitle: 'Modern Alpine w Zakopanem: tradycja i komfort',
-    metaDescription: 'Czym jest Modern Alpine? Jak łączy drewno, rzemiosło i minimalizm. Podhale bez cepelii: nowoczesna willa, noclegi z klimatem.',
+    metaDescription: 'Czym jest Modern Alpine? Jak łączy drewno, rzemiosło i minimalizm. Podhale bez cepelii: nowoczesna domek, noclegi z klimatem.',
     excerpt: 'Modern Alpine: drewno i rzemiosło w czystej formie, światło, spokój i detale jako akcent. Podhale bez udawania „skansenu”.',
     content: `
 <p>Podhale ma silny kod wizualny: drewno, rytm desek, rzemiosło, motyw. Ale współczesny komfort premium potrzebuje też światła, przestrzeni i prostoty. Styl <strong>Modern Alpine</strong> bierze to, co najlepsze z tradycji i przekłada na nowoczesny język – bez cepelii.</p>
@@ -246,12 +246,12 @@ export const blogPosts = [
   <li>cisza i prywatność: premium często zaczyna się od akustyki</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli szukasz <strong>noclegów z klimatem w Zakopanem</strong> w nowoczesnym standardzie, zarezerwuj pobyt w naszej willi. Modern Alpine ma sens wtedy, gdy wspiera odpoczynek – i dokładnie tak go projektujemy.</p>
+<p><strong>CTA:</strong> Jeśli szukasz <strong>noclegów z klimatem w Zakopanem</strong> w nowoczesnym standardzie, zarezerwuj pobyt w naszej domkach. Modern Alpine ma sens wtedy, gdy wspiera odpoczynek – i dokładnie tak go projektujemy.</p>
 `.trim(),
     category: 'noclegi',
     date: '2026-06-07',
-    image: '/images/blog/modern-alpine-styl-goralski-nowoczesna-willa-zakopane.jpg',
-    keywords: ['nowoczesna willa Zakopane', 'styl góralski', 'noclegi z klimatem Zakopane', 'Modern Alpine', 'architektura Podhala']
+    image: '/galeria/IMG-20260729-WA0030.jpg',
+    keywords: ['nowoczesna domek Zakopane', 'styl góralski', 'noclegi z klimatem Zakopane', 'Modern Alpine', 'architektura Podhala']
   },
   {
     id: '6',
@@ -286,7 +286,7 @@ export const blogPosts = [
 </ul>
 
 <h2>Sztuka i rzemiosło: Zakopane z kontekstem</h2>
-<p>Gdy chcesz zostać „pod dachem”, wybierz miejsca, które dają coś więcej niż szybkie zdjęcie: Hasior, Willa Oksza, lokalne pracownie.</p>
+<p>Gdy chcesz zostać „pod dachem”, wybierz miejsca, które dają coś więcej niż szybkie zdjęcie: Hasior, domek Oksza, lokalne pracownie.</p>
 
 <h2>Plan „zima bez nart” na 3 dni</h2>
 <ul>
@@ -295,11 +295,11 @@ export const blogPosts = [
   <li><strong>Dzień 3:</strong> dłuższa dolina → kulig wieczorem (jeśli warunki pozwalają).</li>
 </ul>
 
-<p><strong>CTA:</strong> Jeśli planujesz ferie i szukasz jakościowego odpoczynku pod Tatrami, zarezerwuj pobyt w naszej willi w Zakopanem. Podpowiemy zimowe scenariusze dopasowane do pogody i Twojego tempa – również bez nart.</p>
+<p><strong>CTA:</strong> Jeśli planujesz ferie i szukasz jakościowego odpoczynku pod Tatrami, zarezerwuj pobyt w naszej domkach w Zakopanem. Podpowiemy zimowe scenariusze dopasowane do pogody i Twojego tempa – również bez nart.</p>
 `.trim(),
     category: 'atrakcje',
     date: '2026-06-07',
-    image: '/images/blog/zima-w-zakopanem-bez-nart-atrakcje.jpg',
+    image: '/galeria/IMG-20260729-WA0015.jpg',
     keywords: ['zima w Zakopanem bez nart', 'zimowe atrakcje Tatry', 'gdzie na ferie w góry', 'kulig Zakopane', 'gorące źródła Podhale']
   }
 ] satisfies BlogPost[];

@@ -12,30 +12,30 @@ export default function Home() {
   return (
     <>
       <Helmet>
-        <title>Pokoje u Magdy – Noclegi w Zakopanem blisko Krupówek</title>
+        <title>Cicha Przystań Dzianisz – Luksusowe Domki z Widokiem na Tatry</title>
         <meta 
           name="description" 
-          content="Komfortowe pokoje w Zakopanem. Świetna lokalizacja blisko Krupówek i dworca, parking na posesji oraz rodzinna atmosfera. Zapytaj o wolny termin." 
+          content="Luksusowe domki w Dzianiszu koło Zakopanego. Przepiękny widok na Giewont i Tatry Zachodnie, strefa Wellness (ruska bania, sauna) oraz pełna prywatność." 
         />
-        <link rel="canonical" href="https://pokojeumagdy.pl/" />
+        <link rel="canonical" href="https://cichaprzystandzianisz.pl/" />
         {/* JSON-LD for Local Business */}
         <script type="application/ld+json">
           {`
             {
               "@context": "https://schema.org",
               "@type": "LodgingBusiness",
-              "name": "Pokoje u Magdy",
-              "description": "Komfortowe pokoje w Zakopanem blisko Krupówek",
-              "image": "https://pokojeumagdy.pl/images/hero/hero.png",
+              "name": "Cicha Przystań Dzianisz",
+              "description": "Luksusowe domki z widokiem na Tatry, ruska bania, sauna.",
+              "image": "https://cichaprzystandzianisz.pl/galeria/IMG-20260729-WA0008.jpg",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "ul. Kamieniec 4A",
-                "addressLocality": "Zakopane",
-                "postalCode": "34-500",
+                "streetAddress": "ul. Dworska 73",
+                "addressLocality": "Dzianisz",
+                "postalCode": "34-514",
                 "addressCountry": "PL"
               },
-              "telephone": "+48 508 923 096",
-              "priceRange": "$$"
+              "telephone": "+48 602 222 212",
+              "priceRange": "$$$"
             }
           `}
         </script>

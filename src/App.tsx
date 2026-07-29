@@ -1,7 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { Layout } from './components/layout/Layout';
 import Home from './pages/Home';
-import RoomsPage from './pages/RoomsPage';
+import DomkiPage from './pages/RoomsPage'; // Utrzymujemy ten sam plik, zmienimy go w środku
 import GalleryPage from './pages/GalleryPage';
 import ContactPage from './pages/ContactPage';
 import FaqPage from './pages/FaqPage';
@@ -17,7 +17,7 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/pokoje" element={<RoomsPage />} />
+          <Route path="/domki" element={<DomkiPage />} />
           <Route path="/galeria" element={<GalleryPage />} />
           <Route path="/kontakt" element={<ContactPage />} />
           <Route path="/faq" element={<FaqPage />} />

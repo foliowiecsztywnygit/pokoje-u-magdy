@@ -1,50 +1,46 @@
-import { FadeIn } from '../ui/FadeIn';
-import { Button } from '../ui/Button';
-import { RotatingRozeta } from '../ui/Icons';
-import { AppImage } from '../ui/AppImage';
-import { Link } from 'react-router-dom';
+import { Section } from '../ui/Section';
+import { FadeIn, StaggerContainer, StaggerItem } from '../ui/FadeIn';
+import { advantages } from '../../content/data';
+import { Leaf, MapPin, Heart, Key, Mountain, Flame, Car } from 'lucide-react';
+
+const iconMap: Record<string, React.ElementType> = {
+  Car,
+  MapPin,
+  Leaf,
+  Heart,
+  Key,
+  Mountain,
+  Flame,
+};
 
 export function About() {
   return (
-    <section className="relative py-24 overflow-hidden bg-background">
-      <RotatingRozeta className="w-[800px] h-[800px] -right-[400px] top-1/2 -translate-y-1/2" />
-      
-      <div className="container relative z-10">
-        <div className="bg-background-card rounded-lg shadow-card overflow-hidden flex flex-col lg:flex-row">
-          <div className="lg:w-1/2 p-10 md:p-16 lg:p-20 flex flex-col justify-center">
-            <FadeIn>
-              <h3 className="text-3xl md:text-5xl font-heading text-foreground-heading mb-6 leading-tight">
-                WITAJ W SERCU TATR
-              </h3>
-              <div className="prose prose-lg text-foreground-body font-body leading-relaxed max-w-none mb-10">
-                <p className="mb-4">
-                  Szukasz idealnego miejsca na wypoczynek w górach? Właśnie je znalazłeś. Nasz obiekt to połączenie komfortowych noclegów w Tatrach, wyjątkowych widoków i atmosfery, do której chce się wracać.
-                </p>
-                <p className="mb-4">
-                  Przytulne wnętrza, bliskość natury oraz liczne atrakcje sprawiają, że każdy pobyt staje się niezapomnianym doświadczeniem – niezależnie od pory roku. To idealne miejsce zarówno na rodzinne wakacje w górach, romantyczny weekend we dwoje, jak i aktywny wypoczynek z przyjaciółmi.
-                </p>
-                <p className="mb-4">
-                  Oferujemy komfortowy nocleg w spokojnej okolicy, górskie krajobrazy i chwile relaksu, które tworzą doskonałe warunki do odpoczynku od codzienności.
-                </p>
-                <p>
-                  Marzysz o relaksie z widokiem na Tatry? A może planujesz aktywny urlop pełen górskich atrakcji? U nas znajdziesz wszystko, czego potrzebujesz do udanego pobytu.
-                </p>
+    <Section background="default" id="o-nas">
+      <FadeIn className="text-center max-w-3xl mx-auto mb-20">
+        <h2 className="text-4xl md:text-5xl font-heading text-brand-green mb-6 uppercase">Witaj w Cichej Przystani</h2>
+        <div className="w-24 h-px bg-accent-gold mx-auto mb-6" />
+        <p className="text-foreground-body font-body text-lg leading-relaxed">
+          Stworzyliśmy to miejsce z myślą o tych, którzy szukają wyjątkowego standardu i prawdziwego relaksu u podnóża gór.
+          Nasze dwa niezależne domki łączą w sobie luksus, góralską duszę i przestrzeń na wyłączność.
+        </p>
+      </FadeIn>
+
+      <StaggerContainer className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        {advantages.map((advantage) => {
+          const Icon = iconMap[advantage.icon];
+          return (
+            <StaggerItem key={advantage.id}>
+              <div className="flex flex-col items-center text-center p-8 rounded-none border border-brand-green/20 bg-background-card hover:border-brand-green/40 transition-colors h-full">
+                <div className="w-16 h-16 rounded-full bg-brand-green/5 flex items-center justify-center mb-6">
+                  {Icon && <Icon size={28} className="text-brand-green" />}
+                </div>
+                <h3 className="text-xl font-heading text-brand-green mb-3 uppercase tracking-wide">{advantage.title}</h3>
+                <p className="text-foreground-body font-body">{advantage.description}</p>
               </div>
-              <Link to="/o-nas">
-                <Button variant="primary" size="lg">Poznaj nas</Button>
-              </Link>
-            </FadeIn>
-          </div>
-          <div className="lg:w-1/2 min-h-[400px] relative">
-            <AppImage 
-              src="/images/about/onas.jpg" 
-              alt="Witaj w sercu Tatr" 
-              fallbackSrc="/images/placeholders/portrait.svg"
-              className="absolute inset-0 w-full h-full object-cover"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
+            </StaggerItem>
+          );
+        })}
+      </StaggerContainer>
+    </Section>
   );
 }

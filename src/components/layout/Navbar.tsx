@@ -25,7 +25,7 @@ export function Navbar() {
   }, [location.pathname]);
 
   const navLinks = [
-    { name: 'Pokoje', href: '/pokoje' },
+    { name: 'Domki', href: '/domki' },
     { name: 'Galeria', href: '/galeria' },
     { name: 'Blog', href: '/blog' },
     { name: 'FAQ', href: '/faq' },
@@ -35,8 +35,8 @@ export function Navbar() {
   return (
     <header
       className={cn(
-        'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
-        isScrolled ? 'py-3' : 'py-5'
+        'fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b border-transparent',
+        isScrolled ? 'py-3 bg-background/95 backdrop-blur-md border-brand-green/10' : 'py-5'
       )}
     >
       <div className="container">
@@ -44,8 +44,8 @@ export function Navbar() {
           <div className="md:hidden">
             <button
               className={cn(
-                'p-2 rounded-full border transition-colors',
-                isScrolled ? 'bg-black/45 border-white/15 text-white' : 'bg-black/30 border-white/10 text-white'
+                'p-2 rounded-none border-2 transition-colors',
+                isScrolled ? 'border-brand-green text-brand-green' : 'bg-black/30 border-white/30 text-white'
               )}
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
               aria-label="Toggle menu"
@@ -57,20 +57,24 @@ export function Navbar() {
           <div className="hidden md:flex justify-center">
             <nav
               className={cn(
-                'rounded-full border backdrop-blur-md shadow-lg px-8 py-3',
-                isScrolled ? 'bg-black/55 border-white/20' : 'bg-black/35 border-white/15'
+                'border-2 px-8 py-3 transition-colors duration-300',
+                isScrolled ? 'border-brand-green/20 bg-transparent' : 'bg-black/20 border-white/20 backdrop-blur-sm'
               )}
             >
-              <ul className="flex items-center gap-6">
+              <ul className="flex items-center gap-8">
                 {navLinks.map((link) => {
-                  if (link.name !== 'Pokoje') {
+                  if (link.name !== 'Domki') {
                     return (
                       <li key={link.name}>
                         <Link
                           to={link.href}
-                          className="text-white/95 hover:text-white transition-colors font-ui uppercase text-xs tracking-[0.22em] py-2"
+                          className={cn(
+                            'transition-colors font-ui uppercase text-xs tracking-[0.22em] py-2 relative group',
+                            isScrolled ? 'text-brand-green hover:text-brand-wood' : 'text-white/95 hover:text-white'
+                          )}
                         >
                           {link.name}
+                          <span className="absolute left-0 bottom-0 w-0 h-px bg-current transition-all duration-300 group-hover:w-full" />
                         </Link>
                       </li>
                     );
@@ -81,25 +85,27 @@ export function Navbar() {
                       <div className="flex items-center gap-1">
                         <Link
                           to={link.href}
-                          className="text-white/95 hover:text-white transition-colors font-ui uppercase text-xs tracking-[0.22em] py-2"
+                          className={cn(
+                            'transition-colors font-ui uppercase text-xs tracking-[0.22em] py-2 relative group-hover:text-brand-wood',
+                            isScrolled ? 'text-brand-green' : 'text-white/95'
+                          )}
                         >
                           {link.name}
                         </Link>
-                        <ChevronDown className="w-4 h-4 text-white/80 transition-transform duration-200 group-hover:rotate-180" />
+                        <ChevronDown className={cn("w-4 h-4 transition-transform duration-200 group-hover:rotate-180", isScrolled ? "text-brand-green" : "text-white/80")} />
                       </div>
-                      <div className="absolute top-full left-0 mt-3 w-[300px] bg-black/75 backdrop-blur-md border border-white/15 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 shadow-xl z-50 rounded-2xl overflow-hidden">
+                      <div className="absolute top-full left-0 mt-3 w-[300px] bg-background border-2 border-brand-green/10 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50 p-2">
                         <Link
-                          to="/pokoje"
-                          className="block px-5 py-4 text-white font-ui uppercase tracking-[0.18em] text-xs hover:bg-white/[0.06] transition-colors"
+                          to="/domki"
+                          className="block px-5 py-4 text-brand-green font-ui uppercase tracking-[0.18em] text-xs hover:bg-brand-green/5 transition-colors border-b border-brand-green/10"
                         >
-                          Wszystkie pokoje
+                          Wszystkie domki
                         </Link>
-                        <div className="h-px bg-white/10" />
                         {rooms.map((room) => (
                           <Link
                             key={room.id}
-                            to={`/pokoje#${room.id}`}
-                            className="block px-5 py-3 text-white/85 hover:text-white hover:bg-white/[0.06] transition-colors"
+                            to={`/domki#${room.id}`}
+                            className="block px-5 py-3 text-foreground-body text-sm hover:text-brand-wood hover:bg-brand-green/5 transition-colors"
                           >
                             {room.name}
                           </Link>
@@ -115,10 +121,10 @@ export function Navbar() {
           <Link to="/" className="justify-self-end">
             <img
               src="/logo.png"
-              alt="Logo"
+              alt="Cicha Przystań Dzianisz"
               className={cn(
                 'w-auto object-contain transition-all',
-                isScrolled ? 'h-28' : 'h-32'
+                isScrolled ? 'h-20' : 'h-28'
               )}
             />
           </Link>
@@ -127,17 +133,17 @@ export function Navbar() {
 
       {/* Mobile Nav */}
       {isMobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-black/85 backdrop-blur-md shadow-xl border-t border-white/10">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-background border-b-2 border-brand-green/10">
           <nav className="container py-6 flex flex-col gap-6">
             <ul className="flex flex-col gap-4">
               {navLinks.map((link) => {
-                if (link.name !== 'Pokoje') {
+                if (link.name !== 'Domki') {
                   return (
-                    <li key={link.name}>
+                    <li key={link.name} className="border-b border-brand-green/10 pb-4">
                       <Link
                         to={link.href}
                         onClick={() => setIsMobileMenuOpen(false)}
-                        className="block text-white font-ui uppercase tracking-[0.18em] hover:text-white/80 transition-colors"
+                        className="block text-brand-green font-ui uppercase tracking-[0.18em] hover:text-brand-wood transition-colors"
                       >
                         {link.name}
                       </Link>
@@ -146,30 +152,30 @@ export function Navbar() {
                 }
 
                 return (
-                  <li key={link.name}>
+                  <li key={link.name} className="border-b border-brand-green/10 pb-4">
                     <button
                       type="button"
                       onClick={() => setIsMobileRoomsOpen(v => !v)}
-                      className="w-full flex items-center justify-between text-white font-ui uppercase tracking-[0.18em] hover:text-white/80 transition-colors"
+                      className="w-full flex items-center justify-between text-brand-green font-ui uppercase tracking-[0.18em] hover:text-brand-wood transition-colors"
                     >
                       <span>{link.name}</span>
                       <ChevronDown className={cn("w-5 h-5 transition-transform duration-200", isMobileRoomsOpen && "rotate-180")} />
                     </button>
                     {isMobileRoomsOpen && (
-                      <div className="mt-3 pl-3 border-l border-white/15 flex flex-col">
+                      <div className="mt-3 pl-3 border-l-2 border-brand-green/20 flex flex-col">
                         <Link
-                          to="/pokoje"
+                          to="/domki"
                           onClick={() => setIsMobileMenuOpen(false)}
-                          className="py-2 text-xs font-ui uppercase tracking-[0.22em] text-white hover:text-white/80 transition-colors"
+                          className="py-3 text-xs font-ui uppercase tracking-[0.22em] text-brand-green hover:text-brand-wood transition-colors border-b border-brand-green/5"
                         >
-                          Wszystkie pokoje
+                          Wszystkie domki
                         </Link>
                         {rooms.map((room) => (
                           <Link
                             key={room.id}
-                            to={`/pokoje#${room.id}`}
+                            to={`/domki#${room.id}`}
                             onClick={() => setIsMobileMenuOpen(false)}
-                            className="py-2 text-white/85 hover:text-white transition-colors"
+                            className="py-3 text-foreground-body text-sm hover:text-brand-wood transition-colors"
                           >
                             {room.name}
                           </Link>

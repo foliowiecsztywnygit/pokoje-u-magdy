@@ -19,7 +19,7 @@ export default function BlogCategoryPage() {
   return (
     <div className="pt-24 min-h-screen">
       <Helmet>
-        <title>{category.title} | Blog | Pokoje u Magdy</title>
+        <title>{category.title} | Blog | Cicha Przystań Dzianisz</title>
         <meta name="description" content={`Wpisy na blogu z kategorii ${category.title}. Porady i ciekawostki.`} />
       </Helmet>
 

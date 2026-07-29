@@ -26,13 +26,14 @@ export default function BlogPostPage() {
           {`
             {
               "@context": "https://schema.org",
-              "@type": "Article",
+              "@type": "BlogPosting",
               "headline": "${post.title}",
               "image": "${post.image}",
               "datePublished": "${post.date}",
+              "dateModified": "${post.date}",
               "author": {
                 "@type": "Organization",
-                "name": "Pokoje u Magdy"
+                "name": "Cicha Przystań Dzianisz"
               }
             }
           `}

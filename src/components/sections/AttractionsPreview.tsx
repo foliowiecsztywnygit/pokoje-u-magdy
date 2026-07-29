@@ -16,8 +16,8 @@ export function AttractionsPreview() {
         <div className="max-w-2xl">
           <h2 className="text-4xl md:text-5xl font-heading mb-4 text-foreground">Odkrywaj Tatry</h2>
           <Separator className="mx-0 max-w-[150px] mb-6" />
-          <p className="text-foreground-muted text-lg">
-            Zakopane to nie tylko Krupówki. Odkryj najpiękniejsze miejsca w Tatrach i zaplanuj swój idealny urlop z naszą bazą wiedzy.
+          <p className="text-foreground-body font-body text-lg">
+            Dzianisz to doskonała baza wypadowa. Odkryj najpiękniejsze miejsca w Tatrach i zaplanuj swój idealny urlop z dala od zgiełku.
           </p>
         </div>
         <Link 

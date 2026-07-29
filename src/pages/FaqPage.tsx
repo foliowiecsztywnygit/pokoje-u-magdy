@@ -5,8 +5,8 @@ export default function FaqPage() {
   return (
     <div className="pt-24">
       <Helmet>
-        <title>FAQ | Pokoje u Magdy Zakopane</title>
-        <meta name="description" content="FAQ: parking, zameldowanie, Wi‑Fi, płatności i praktyczne informacje o pobycie. Sprawdź odpowiedzi przed rezerwacją noclegu w Zakopanem." />
+        <title>FAQ | Cicha Przystań Dzianisz</title>
+        <meta name="description" content="FAQ: parking, zameldowanie, wyposażenie domków, strefa Wellness i informacje o pobycie. Sprawdź odpowiedzi przed rezerwacją." />
       </Helmet>
       <Faq />
     </div>

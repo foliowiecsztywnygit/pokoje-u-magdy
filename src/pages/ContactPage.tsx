@@ -6,8 +6,8 @@ export default function ContactPage() {
   return (
     <div className="pt-24">
       <Helmet>
-        <title>Kontakt | Pokoje u Magdy Zakopane</title>
-        <meta name="description" content="Skontaktuj się z nami. Pokoje u Magdy w Zakopanem - sprawdź dojazd, telefon i formularz kontaktowy. Zarezerwuj swój pobyt w górach." />
+        <title>Kontakt | Cicha Przystań Dzianisz</title>
+        <meta name="description" content="Skontaktuj się z nami. Cicha Przystań w Dzianiszu - sprawdź dojazd, telefon i formularz kontaktowy. Zarezerwuj swój luksusowy domek w górach." />
       </Helmet>
 
       <FadeIn className="container mt-8 mb-8">

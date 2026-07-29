@@ -12,9 +12,9 @@ export default function GalleryPage() {
 
   const categories = [
     { id: 'all', label: 'Wszystkie' },
-    { id: 'pokoje', label: 'Pokoje' },
+    { id: 'domki', label: 'Domki' },
     { id: 'wnetrza', label: 'Wnętrza' },
-    { id: 'zewnatrz', label: 'Z zewnątrz' },
+    { id: 'otoczenie', label: 'Otoczenie' },
   ];
 
   const filteredPhotos = filter === 'all' 
@@ -24,8 +24,8 @@ export default function GalleryPage() {
   return (
     <div className="pt-24 min-h-screen">
       <Helmet>
-        <title>Galeria | Pokoje u Magdy Zakopane</title>
-        <meta name="description" content="Zobacz zdjęcia naszego obiektu. Przytulne pokoje, nowoczesne łazienki, góralski klimat i piękne widoki na Tatry." />
+        <title>Galeria | Cicha Przystań Dzianisz</title>
+        <meta name="description" content="Zobacz zdjęcia naszego obiektu. Luksusowe domki na wyłączność, góralski klimat i piękne widoki na Giewont i Tatry Zachodnie." />
       </Helmet>
 
       <Section ornament>

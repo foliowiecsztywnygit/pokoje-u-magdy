@@ -1,66 +1,53 @@
-import { Section } from '../ui/Section';
-import { StaggerContainer, StaggerItem } from '../ui/FadeIn';
+import { FadeIn, StaggerContainer, StaggerItem } from '../ui/FadeIn';
+import { Card } from '../ui/Card';
 import { AppImage } from '../ui/AppImage';
 
 export function PromoCards() {
-  const promos = [
+  const cards = [
     {
-      id: 1,
-      title: 'Pożegnanie Lata 2026',
-      image: '/images/promos/pozegnanie-lata-2026.jpg',
+      title: 'Ruska bania i sauna',
+      description: 'Zrelaksuj się po górskich wędrówkach w naszej strefie Wellness. Tradycyjna ruska bania i sauna dostępne na wyłączność dla naszych gości po wcześniejszym umówieniu.',
+      image: '/galeria/IMG-20260729-WA0004.jpg',
+      alt: 'Ruska bania przy domkach',
     },
     {
-      id: 2,
-      title: 'Maj w promocji',
-      image: '/images/promos/maj-w-promocji.jpg',
+      title: 'Z dala od zgiełku',
+      description: 'Odpocznij w otoczeniu natury. Cicha Przystań to idealne miejsce, by uciec od tłumów, cieszyć się ciszą, spokojem i luksusowym standardem domków.',
+      image: '/galeria/IMG-20260729-WA0031.jpg',
+      alt: 'Cicha Przystań w otoczeniu natury',
     },
-    {
-      id: 3,
-      title: 'Czerwcówka w górach',
-      image: '/images/promos/czerwcowka-w-gorach.jpg',
-    },
-    {
-      id: 4,
-      title: 'Sylwester 2026/2027',
-      image: '/images/promos/sylwester-2026-2027.jpg',
-    }
   ];
 
   return (
-    <Section background="default" className="py-24">
-      <div className="container flex flex-col items-center">
-        {/* Floating Badge */}
-        <div className="inline-flex items-center justify-center px-6 py-2 bg-brand-brown text-white font-ui uppercase text-sm tracking-widest rounded-pill mb-12 shadow-md z-10 -mt-32">
-          Najnowsze Promocje
-        </div>
-
-        <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full">
-          {promos.map((promo) => (
-            <StaggerItem key={promo.id}>
-              <div className="rounded-lg overflow-hidden flex flex-col h-[400px] shadow-card app-transition hover:-translate-y-2 hover:shadow-[0_10px_40px_rgba(0,0,0,0.08)] cursor-pointer group">
-                {/* Top 50% Image */}
-                <div className="h-1/2 relative overflow-hidden">
+    <section className="py-24 bg-background">
+      <div className="container">
+        <StaggerContainer className="grid md:grid-cols-2 gap-8">
+          {cards.map((card, i) => (
+            <StaggerItem key={i}>
+              <Card hover className="h-full overflow-hidden bg-background-card rounded-none border border-brand-green/20">
+                <div className="relative h-72 md:h-80 overflow-hidden">
                   <AppImage 
-                    src={promo.image} 
-                    alt={promo.title}
+                    src={card.image} 
+                    alt={card.alt} 
+                    className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
+                    loading="lazy"
                     fallbackSrc="/images/placeholders/landscape.svg"
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                   />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                  <div className="absolute bottom-0 left-0 p-8 w-full">
+                    <h3 className="text-2xl md:text-3xl font-heading text-white mb-3 uppercase tracking-wide">
+                      {card.title}
+                    </h3>
+                    <p className="text-white/90 font-body text-sm md:text-base leading-relaxed">
+                      {card.description}
+                    </p>
+                  </div>
                 </div>
-                {/* Bottom 50% Yellow Block */}
-                <div className="h-1/2 bg-accent-yellow flex flex-col items-center justify-center p-6 text-center">
-                  <span className="font-ui uppercase text-[10px] tracking-widest text-brand-brown-dark/70 mb-2">
-                    OFERTY SPECJALNE
-                  </span>
-                  <h3 className="font-heading text-xl md:text-2xl text-brand-brown-dark m-0 leading-tight">
-                    {promo.title}
-                  </h3>
-                </div>
-              </div>
+              </Card>
             </StaggerItem>
           ))}
         </StaggerContainer>
       </div>
-    </Section>
+    </section>
   );
 }

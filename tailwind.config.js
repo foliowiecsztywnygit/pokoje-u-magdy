@@ -16,32 +16,36 @@ export default {
     extend: {
       colors: {
         background: {
-          DEFAULT: 'var(--bg-page)',
-          card: 'var(--bg-card)',
+          DEFAULT: '#FDFBF7', // Off-white, ciepła złamana biel
+          card: '#FFFFFF',
         },
         brand: {
-          brown: 'var(--color-brand-brown)',
-          'brown-dark': 'var(--color-brand-brown-dark)',
+          green: '#1A362D', // Deep forest green
+          'green-light': '#2A5245',
+          wood: '#8B5A2B', // Warm wood
+          'wood-light': '#A67345',
+          graphite: '#2D2D2D', // Dark graphite
         },
         accent: {
-          yellow: 'var(--color-accent-yellow)',
+          gold: '#C4A47C', // Luksusowy złoty/mosiężny akcent
         },
         foreground: {
-          heading: 'var(--text-heading)',
-          body: 'var(--text-body)',
+          heading: '#1A362D',
+          body: '#4A4A4A',
+          muted: '#737373',
         }
       },
       fontFamily: {
-        heading: ['"Montserrat"', 'sans-serif'],
+        heading: ['"Playfair Display"', 'serif'],
         body: ['"Montserrat"', 'sans-serif'],
         ui: ['"Montserrat"', 'sans-serif'],
-        hane: ['"Hane"', '"Montserrat"', 'sans-serif'],
+        hane: ['"Playfair Display"', 'serif'],
       },
       borderRadius: {
-        'sm': 'var(--border-radius-sm)',
-        'md': 'var(--border-radius-md)',
-        'lg': 'var(--border-radius-lg)',
-        'pill': 'var(--border-radius-pill)',
+        'sm': '0.125rem',
+        'md': '0.25rem',
+        'lg': '0.5rem',
+        'pill': '9999px',
       },
       transitionTimingFunction: {
         'app': 'cubic-bezier(0.16, 1, 0.3, 1)',
@@ -51,6 +55,14 @@ export default {
       },
       boxShadow: {
         'card': '0 4px 20px rgba(0,0,0,0.03)',
+      },
+      borderWidth: {
+        DEFAULT: '1px',
+        '0': '0',
+        '2': '2px',
+        '3': '3px',
+        '4': '4px',
+        '8': '8px',
       }
     },
   },

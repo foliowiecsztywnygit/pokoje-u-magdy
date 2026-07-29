@@ -37,22 +37,25 @@ export function Hero() {
       <div 
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
         style={{ 
-          backgroundImage: 'url("/images/hero/hero.png")',
+          backgroundImage: 'url("/galeria/IMG-20260729-WA0008.jpg")',
           transform: `translate3d(${offset.x}px, ${offset.y}px, 0) scale(1.08)`,
           willChange: 'transform',
         }}
       >
-        <div className="absolute inset-0 bg-black/20" />
+        <div className="absolute inset-0 bg-black/40" />
       </div>
 
-      <div className="container relative z-10 flex flex-col items-center justify-center w-full">
+      <div className="container relative z-10 flex flex-col items-center justify-center w-full mt-24">
         <FadeIn delay={0.2} className="text-center w-full">
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-hane text-white font-medium uppercase tracking-[0.18em] leading-tight">
-            Pokoje u Magdy
+            Cicha Przystań
           </h1>
-          <p className="mt-4 text-white/90 font-hane font-medium uppercase tracking-[0.22em] text-sm md:text-base">
-            Zakopane
+          <p className="mt-4 text-white/90 font-ui font-medium uppercase tracking-[0.22em] text-sm md:text-base">
+            Luksusowe Domki z Widokiem na Tatry
           </p>
+          <div className="mt-8">
+             <div className="w-16 h-px bg-accent-gold mx-auto" />
+          </div>
         </FadeIn>
       </div>
     </section>
